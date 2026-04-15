@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Claude Skills repository powering a NEON autonomous ecological analyst"
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "CC-BY-4.0" }
+license = { text = "Apache-2.0" }
 authors = [{ name = "NEON Agent Skills contributors" }]
 
 dependencies = [

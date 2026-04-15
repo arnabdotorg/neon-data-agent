@@ -199,4 +199,6 @@ Never paste keys into chat with an agent. Never commit `.env`.
 
 ## License
 
-The skills repository is CC BY 4.0, matching NEON's own licensing direction. All agent outputs include attribution strings for every data product consumed.
+The skills repository is licensed under **Apache License 2.0** (see `LICENSE`).
+
+Note that this license covers the *code and documentation in this repository*. Data products consumed by the agent (NEON, Daymet, GBIF, USGS, MODIS/Landsat via GEE, Ameriflux, etc.) are each licensed by their respective providers. Every agent output includes attribution strings for every data product consumed — NEON moves from CC0 to CC BY 4.0 in June 2026, and the agent honors that from day one.
